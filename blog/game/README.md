@@ -97,6 +97,7 @@ export default {
             { name: '空戰奇兵 8：希孚之翼'},
             { name: '數碼寶貝 Next Order' },
             { name: 'Grand Theft Auto V' },
+            { name: 'Grand Theft Auto VI' },
             { name: '魔物獵人 荒野' },
             { name: '最後生還者 第I章' },
             { name: '非常普通的鹿 DEEEER Simulator'},
