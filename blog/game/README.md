@@ -85,6 +85,7 @@ export default {
             { name: '薩爾達無雙：封印戰記' },
             { name: '星際火狐 StarFox' },
             { name: '斯普拉遁：塗擊隊' },
+            { name: '薩爾達傳說：時之笛 重製版'}
           ]
         },
         {
